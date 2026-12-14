@@ -1,0 +1,163 @@
+{
+  "dataset": "Twitter US Airline Sentiment - stratified United Airlines subset",
+  "model": "openai/gpt-oss-20b",
+  "preprocessing": {
+    "input_rows": 120,
+    "analyzed_posts": 120
+  },
+  "sentiment_counts": {
+    "Neutral": 31,
+    "Positive": 37,
+    "Negative": 52
+  },
+  "sentiment_percentages": {
+    "Neutral": 25.8,
+    "Positive": 30.8,
+    "Negative": 43.3
+  },
+  "emotion_counts": {
+    "frustration": 42,
+    "uncertainty": 17,
+    "gratitude": 15,
+    "anger": 8,
+    "joy": 16,
+    "excitement": 6,
+    "Other/Not identifiable": 8,
+    "concern": 6,
+    "neutral": 1,
+    "sadness": 1
+  },
+  "emotion_percentages": {
+    "frustration": 35.0,
+    "uncertainty": 14.2,
+    "gratitude": 12.5,
+    "anger": 6.7,
+    "joy": 13.3,
+    "excitement": 5.0,
+    "Other/Not identifiable": 6.7,
+    "concern": 5.0,
+    "neutral": 0.8,
+    "sadness": 0.8
+  },
+  "recurring_themes": [
+    {
+      "topic": "flight assistance",
+      "count": 3,
+      "sentiment_breakdown": {
+        "Positive": 2,
+        "Negative": 1
+      }
+    },
+    {
+      "topic": "flight delay",
+      "count": 3,
+      "sentiment_breakdown": {
+        "Negative": 3
+      }
+    },
+    {
+      "topic": "flight experience",
+      "count": 3,
+      "sentiment_breakdown": {
+        "Positive": 2,
+        "Negative": 1
+      }
+    },
+    {
+      "topic": "baggage policy",
+      "count": 2,
+      "sentiment_breakdown": {
+        "Neutral": 2
+      }
+    },
+    {
+      "topic": "customer service",
+      "count": 2,
+      "sentiment_breakdown": {
+        "Negative": 2
+      }
+    },
+    {
+      "topic": "lack of communication",
+      "count": 2,
+      "sentiment_breakdown": {
+        "Negative": 2
+      }
+    },
+    {
+      "topic": "appreciation",
+      "count": 2,
+      "sentiment_breakdown": {
+        "Positive": 2
+      }
+    },
+    {
+      "topic": "flight booking",
+      "count": 2,
+      "sentiment_breakdown": {
+        "Neutral": 2
+      }
+    },
+    {
+      "topic": "lost luggage",
+      "count": 2,
+      "sentiment_breakdown": {
+        "Negative": 2
+      }
+    },
+    {
+      "topic": "flight delays",
+      "count": 2,
+      "sentiment_breakdown": {
+        "Negative": 2
+      }
+    }
+  ],
+  "emerging_topics": [
+    "flight assistance",
+    "flight delay",
+    "flight experience",
+    "baggage policy",
+    "customer service"
+  ],
+  "mean_confidence": 0.865,
+  "source_label_comparison": {
+    "reference": "Original crowd-sourced airline_sentiment labels",
+    "matches": 94,
+    "agreement_percent": 78.3
+  },
+  "challenge_task": {
+    "post": "I was excited about the new update because the interface looks much cleaner. But the app keeps crashing whenever I try to make a payment. The support team has not responded, and I am honestly furious.",
+    "overall_sentiment": "Negative",
+    "emotions": [
+      "Excited",
+      "Frustrated",
+      "Angry",
+      "Furious"
+    ],
+    "aspects": [
+      {
+        "aspect": "interface design",
+        "sentiment": "Positive",
+        "evidence": "interface looks much cleaner"
+      },
+      {
+        "aspect": "app stability",
+        "sentiment": "Negative",
+        "evidence": "app keeps crashing whenever I try to make a payment"
+      },
+      {
+        "aspect": "payment functionality",
+        "sentiment": "Negative",
+        "evidence": "app keeps crashing whenever I try to make a payment"
+      },
+      {
+        "aspect": "support responsiveness",
+        "sentiment": "Negative",
+        "evidence": "support team has not responded"
+      }
+    ],
+    "overall_confidence": 0.9,
+    "justification": "The user’s frustration over crashes, payment failures, and unresponsive support dominates the single positive remark about the interface, resulting in an overall negative sentiment."
+  }
+}
